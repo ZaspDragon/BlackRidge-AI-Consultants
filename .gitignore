@@ -2,3 +2,9 @@ node_modules
 dist
 .env
 .env.*
+.DS_Store
+.vite
+.vercel
+coverage
+*.log
+*.local
